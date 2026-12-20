@@ -1,35 +1,30 @@
-<img src="assets/banner-en.gif" alt="Hi! I'm René — Web Developer, Automation">
+<img src="assets/banner-en.gif" alt="Hi! I'm René — Web Developer, Automation" width="100%">
 
-<br>
+## About Me
 
-## <picture><img src="https://github.com/renebell0/assets/blob/aefb9c91f39e5c7c2c25cffcfcc6dfbe820c90a8/gif/about_me.gif" width="50px"></picture> About Me <picture><img src="https://github.com/renebell0/assets/blob/aefb9c91f39e5c7c2c25cffcfcc6dfbe820c90a8/gif/about_me.gif" width="50px"></picture>
-
-<picture><img align="right" src="https://github.com/renebell0/assets/blob/556b4beb7a2423e3a667a67efa71b31d38103ab9/gif/Right_Side.gif" width="250px"></picture>
-
-<br><br>
-Hi! I'm passionate about technology, focused on solving problems and building efficient solutions. A little about me:
-
-- 🏆 Programmer.
-- 🌐 Web Developer: building efficient full-stack solutions.
-- 🤖 Automation Specialist with n8n: optimizing workflows.
 - 🧑‍🎓 TSU in Computer Engineering.
 - 🤓 Continuously learning new technologies.
-- 💼 Open to new job opportunities. [View my CV](https://renebello.com/document/renecurriculum.pdf)
-- :boom: Visit my projects at [MY WEBSITE](https://renebello.com).
-<br>
+- 💼 Open to new job opportunities.
+  [View my CV](https://renebello.com/document/renecurriculum.pdf)
+- 💥 Projects and services at
+  [renebello.com](https://renebello.com).
 
-</br></br>
 ## 🐍 A snake eating my contributions
 
 <p align="center">
-	<img src="https://github.com/renebell0/assets/blob/1ff3a1358c2ef287c07e6f7c5edbb8985074c6bd/svg/github-contribution-grid-snake.svg" alt="Snake Game"/>
+  <img src="https://github.com/renebell0/assets/blob/1ff3a1358c2ef287c07e6f7c5edbb8985074c6bd/svg/github-contribution-grid-snake.svg" alt="Snake Game" width="100%">
 </p>
 
 ---
 
 ## 🔐 PGP Public Key
 
-**Fingerprint:** `C68B 4AB3 248A 028F 0F99 A357 1070 7D82 E1EB E110`
+**Fingerprint:**
+
+```
+C68B 4AB3 248A 028F 0F99
+A357 1070 7D82 E1EB E110
+```
 
 - **UID:** Rene Bello <contacto@renebello.com>
 - **Algorithm:** Ed25519
