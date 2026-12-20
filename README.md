@@ -1,13 +1,6 @@
-<img src="assets/banner-en.gif" alt="Hi! I'm René — Web Developer, Automation" width="100%">
+<img src="assets/profile-en.gif" alt="Hi! I'm René — Web Developer, Automation. TSU in Computer Engineering, continuously learning, open to new job opportunities. renebello.com" width="100%">
 
-## About Me
-
-- 🧑‍🎓 TSU in Computer Engineering.
-- 🤓 Continuously learning new technologies.
-- 💼 Open to new job opportunities.
-  [View my CV](https://renebello.com/document/renecurriculum.pdf)
-- 💥 Projects and services at
-  [renebello.com](https://renebello.com).
+[renebello.com](https://renebello.com) · [View my CV](https://renebello.com/document/renecurriculum.pdf)
 
 ## 🐍 A snake eating my contributions
 
