@@ -1,30 +1,26 @@
 <img src="assets/profile-en.gif" alt="Hi! I'm René — Web Developer, Automation. TSU in Computer Engineering, continuously learning, open to new job opportunities. renebello.com" width="100%">
 
-[renebello.com](https://renebello.com) · [View my CV](https://renebello.com/document/renecurriculum.pdf)
-
-## 🐍 A snake eating my contributions
-
 <p align="center">
-  <img src="https://github.com/renebell0/assets/blob/1ff3a1358c2ef287c07e6f7c5edbb8985074c6bd/svg/github-contribution-grid-snake.svg" alt="Snake Game" width="100%">
+  <a href="https://renebello.com">renebello.com</a> ·
+  <a href="https://renebello.com/document/renecurriculum.pdf">View my CV</a>
 </p>
 
 ---
 
-## 🔐 PGP Public Key
+## PGP Public Key
 
-**Fingerprint:**
+Use this key to send me encrypted mail or verify my signatures.
+Always verify the fingerprint through a second channel before trusting it.
 
-```
-C68B 4AB3 248A 028F 0F99
-A357 1070 7D82 E1EB E110
-```
+| | |
+|---|---|
+| **UID** | Rene Bello &lt;contacto@renebello.com&gt; |
+| **Algorithm** | Ed25519 |
+| **Fingerprint** | `C68B 4AB3 248A 028F 0F99 A357 1070 7D82 E1EB E110` |
 
-- **UID:** Rene Bello <contacto@renebello.com>
-- **Algorithm:** Ed25519
-- **Note:** `2E1EBE110` = RENEBELLO
-- ⚠️ Verify the fingerprint before trusting this key.
+The last ten hex digits, `2E1EBE110`, read **RENEBELLO**.
 
-### Key block — octopus shape 🐙
+### Key block — octopus shape
 
 ```
 -----BEGIN PGP PUBLIC KEY BLOCK-----
