@@ -1,9 +1,10 @@
 <img src="assets/profile-en.gif" alt="Hi! I'm René — Web Developer, Automation. TSU in Computer Engineering, continuously learning, open to new job opportunities. renebello.com" width="100%">
 
-<p align="center">
-  <a href="https://renebello.com">renebello.com</a> ·
-  <a href="https://renebello.com/document/renecurriculum.pdf">View my CV</a>
-</p>
+<div align="center">
+
+<a href="https://renebello.com">renebello.com</a> · <a href="https://renebello.com/document/renecurriculum.pdf">View my CV</a>
+
+</div>
 
 ---
 
